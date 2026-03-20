@@ -403,7 +403,7 @@ sub print_hunk_blamediff {
         croak 'missing argument';
     }
 
-    my $format = "%-8.8s|%4.4s|%-30.30s|%-30.30s\n";
+    my $format = "%-8.8s|%4.4s|%-80.80s|%-80.80s\n";
     for (my $i = 0; $i < @{$hunk->{lines}}; $i++) {
         my $line_r = $hunk->{lines}[$i];
         my $bi = $blame_indexes->[$i];
